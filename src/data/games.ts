@@ -66,11 +66,11 @@ export const tiers: TierList[] = [
 //www.steamgriddb.com/grid/623097
 export const gamesPlaying: GamePlaying[] = [
     {
-        name: "Clair Obscur: Expedition 33",
+        name: "Final Fantasy XVI",
         imageUrl:
-            "https://images.launchbox-app.com//9fd4edd1-a6ef-404a-b650-4051cdaad520.jpg",
-        startDate: new Date("2026-09-26"),
-        genres: ["RPG de Turno"],
+            "https://images.launchbox-app.com//e23ca7d0-e686-47c2-acbf-2bf74e50ffdd.jpg",
+        startDate: new Date("2026-10-31"),
+        genres: ["Action RPG"],
         tier: "playing",
         finished: false,
     },
@@ -86,6 +86,18 @@ const gamesObraDeArte: Game[] = [
         startDate: new Date("2024-04-20"),
         endDate: new Date("2024-05-03"),
         genres: ["Action RPG"],
+        tier: "obra-de-arte",
+        finished: true,
+    },
+    {
+        name: "Clair Obscur: Expedition 33",
+        imageUrl:
+            "https://images.launchbox-app.com//9fd4edd1-a6ef-404a-b650-4051cdaad520.jpg",
+        startDate: new Date("2026-09-26"),
+        endDate: new Date("2026-10-31"),
+        hours: horasMinutosToHoras(74, 40),
+        rating: 9.7,
+        genres: ["RPG de Turno"],
         tier: "obra-de-arte",
         finished: true,
     },
