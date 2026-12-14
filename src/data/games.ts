@@ -66,10 +66,19 @@ export const tiers: TierList[] = [
 //www.steamgriddb.com/grid/623097
 export const gamesPlaying: GamePlaying[] = [
     {
+        name: "Beast of Reincarnation",
+        imageUrl:
+            "https://images.launchbox-app.com//ef29e959-935c-4235-b5bf-963726cc1ef5.jpg",
+        startDate: new Date("2026-12-12"),
+        genres: ["Action RPG"],
+        tier: "playing",
+        finished: false,
+    },
+    {
         name: "Final Fantasy XVI",
         imageUrl:
             "https://images.launchbox-app.com//e23ca7d0-e686-47c2-acbf-2bf74e50ffdd.jpg",
-        startDate: new Date("2026-10-31"),
+        startDate: new Date("2026-11-01"),
         genres: ["Action RPG"],
         tier: "playing",
         finished: false,
@@ -520,6 +529,18 @@ const gamesBom: Game[] = [
         hours: 51.4,
         tier: "bom",
         finished: false,
+    },
+    {
+        name: "ReSetna",
+        imageUrl:
+            "https://cdn2.steamgriddb.com/thumb/f17530e3987b3450f706907382d220e2.jpg",
+        startDate: new Date("2026-12-08"),
+        endDate: new Date("2025-12-11"),
+        genres: ["Metroidvania"],
+        rating: 6.0,
+        hours: 9.0,
+        tier: "bom",
+        finished: true,
     },
 ];
 
